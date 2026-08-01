@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estudando a Bíblia — estudos que cruzam Escritura, ciência e vida</title>
+<meta name="description" content="Uma biblioteca de estudos bíblicos que cruzam teologia, neurociência e a vida cristã prática.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Literata:ital,opsz,wght@0,18..144,400;0,18..144,500;0,18..144,600;1,18..144,400;1,18..144,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="trilho-progresso" aria-hidden="true"></div>
+
+<header class="topo">
+  <div class="topo__marca">
+    <span class="topo__marca-icone">✦</span>
+    <span class="topo__marca-texto">Estudando a Bíblia</span>
+  </div>
+  <nav class="topo__nav">
+    <a href="#biblioteca">Estudos</a>
+    <a href="#sobre">Sobre</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__fundo" aria-hidden="true">
+      <svg class="hero__sinapses" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice">
+        <g class="linhas">
+          <path d="M60,120 C 260,60 380,260 560,180 S 900,60 1140,140" />
+          <path d="M20,380 C 220,320 340,480 540,400 S 860,320 1180,420" />
+          <path d="M80,600 C 300,540 420,660 620,600 S 960,520 1160,620" />
+        </g>
+        <g class="nos">
+          <circle cx="60" cy="120" r="5"/>
+          <circle cx="560" cy="180" r="5"/>
+          <circle cx="1140" cy="140" r="5"/>
+          <circle cx="20" cy="380" r="5"/>
+          <circle cx="540" cy="400" r="5"/>
+          <circle cx="1180" cy="420" r="5"/>
+          <circle cx="80" cy="600" r="5"/>
+          <circle cx="620" cy="600" r="5"/>
+          <circle cx="1160" cy="620" r="5"/>
+        </g>
+      </svg>
+    </div>
+
+    <p class="hero__eyebrow">Uma biblioteca de estudos</p>
+    <h1 class="hero__titulo">Fé pensada <em>com profundidade</em></h1>
+    <p class="hero__lide">
+      Estudos que levam a Escritura a sério e não têm medo de conversar com
+      outras áreas — neurociência, filosofia, física — para iluminar o texto
+      bíblico, nunca para substituí-lo. Cada estudo é uma trilha: devagar,
+      com Bíblia aberta.
+    </p>
+    <div class="hero__cta">
+      <a href="#biblioteca" class="botao botao--primario">Ver os estudos</a>
+      <a href="#sobre" class="botao botao--fantasma">Como usar este site</a>
+    </div>
+    <div class="hero__rolar" aria-hidden="true">
+      <span></span> continue rolando
+    </div>
+  </section>
+
+  <!-- BIBLIOTECA DE ESTUDOS -->
+  <section class="biblioteca" id="biblioteca">
+    <div class="biblioteca__topo">
+      <div>
+        <p class="rotulo">Biblioteca</p>
+        <h2 class="biblioteca__titulo">Todos os estudos</h2>
+      </div>
+      <div class="biblioteca__filtros" role="group" aria-label="Filtrar estudos por assunto">
+        <button class="filtro" type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+        <button class="filtro" type="button" data-filtro="teologia" aria-pressed="false">Teologia</button>
+        <button class="filtro" type="button" data-filtro="mente" aria-pressed="false">Mente &amp; fé</button>
+      </div>
+    </div>
+
+    <div class="biblioteca__grade" id="grade-estudos">
+
+      <a class="estudo-card" href="estudos/dualidade-de-deus.html" data-categoria="teologia">
+        <div class="estudo-card__topo">
+          <i class="chip chip--biblia">Escritura</i>
+          <i class="chip chip--conceito">Teologia</i>
+        </div>
+        <h3 class="estudo-card__titulo">A dualidade de Deus: soberania e livre-arbítrio</h3>
+        <p class="estudo-card__resumo">
+          Davi é incitado por Satanás em 1 Crônicas e por Deus em 2 Samuel. Um estudo
+          sobre dupla causalidade — como a soberania de Deus e a responsabilidade
+          humana coexistem sem se anular.
+        </p>
+        <div class="estudo-card__rodape">
+          <span class="estudo-card__leitura">9 pontos · ~12 min</span>
+          <span class="estudo-card__ir">Ler estudo →</span>
+        </div>
+      </a>
+
+      <a class="estudo-card" href="estudos/atencao-recuperada.html" data-categoria="mente">
+        <div class="estudo-card__topo">
+          <i class="chip chip--biblia">Escritura</i>
+          <i class="chip chip--ciencia">Neurociência</i>
+        </div>
+        <h3 class="estudo-card__titulo">Como recuperar biblicamente sua atenção</h3>
+        <p class="estudo-card__resumo">
+          Sua atenção é disputada por algoritmos e notificações — mas a batalha
+          começa antes da tela acender. Um estudo que cruza neurociência da
+          atenção com o que a Escritura diz sobre guardar o coração.
+        </p>
+        <div class="estudo-card__rodape">
+          <span class="estudo-card__leitura">12 pontos · ~15 min</span>
+          <span class="estudo-card__ir">Ler estudo →</span>
+        </div>
+      </a>
+
+      <div class="estudo-card estudo-card--em-breve" data-categoria="todos" aria-disabled="true">
+        <div class="estudo-card__topo">
+          <i class="chip chip--biblia">Em preparo</i>
+        </div>
+        <h3 class="estudo-card__titulo">Novo estudo em breve</h3>
+        <p class="estudo-card__resumo">
+          Esta biblioteca cresce aos poucos. Volte em breve para o próximo estudo.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SOBRE / COMO USAR -->
+  <section class="sobre" id="sobre">
+    <div class="sobre__grade">
+      <div class="sobre__coluna">
+        <p class="rotulo">Sobre este site</p>
+        <h2>Duas lentes, uma só verdade</h2>
+        <p>
+          Este espaço reúne estudos que cruzam campos que raramente se sentam à
+          mesma mesa — como neurociência, física ou filosofia — com a revelação
+          das Escrituras. Não para provar a Bíblia com ciência, nem o contrário,
+          mas porque descrevem, em linguagens diferentes, o mesmo território:
+          o coração e a mente humana diante de Deus.
+        </p>
+        <p>
+          Cada estudo é independente e pode ser lido isoladamente — não é
+          necessário seguir uma ordem. Escolha o tema que fala com o momento
+          que você está vivendo.
+        </p>
+      </div>
+      <div class="sobre__coluna sobre__coluna--como">
+        <p class="rotulo">Como aproveitar melhor</p>
+        <ul class="lista-como">
+          <li><span>01</span> Leia devagar — isto não são artigos, são trilhas de reflexão.</li>
+          <li><span>02</span> Abra sua Bíblia física ou digital e leia cada texto em contexto.</li>
+          <li><span>03</span> Ao final de cada ponto, pare e pergunte: <em>onde isso aparece em mim?</em></li>
+          <li><span>04</span> Termine pela oração e pela pergunta de reflexão, não apenas pela leitura.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <p>Estudos elaborados para reflexão pessoal e em grupo, cruzando textos bíblicos e outras áreas do conhecimento.</p>
+  <p class="rodape__citacao">Todas as referências bíblicas citadas ao longo de cada estudo.</p>
+</footer>
+
+<script>
+  // filtro simples da biblioteca de estudos, sem dependências
+  (function(){
+    var botoes = document.querySelectorAll('.filtro');
+    var cartoes = document.querySelectorAll('#grade-estudos > [data-categoria]');
+    botoes.forEach(function(botao){
+      botao.addEventListener('click', function(){
+        botoes.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+        botao.setAttribute('aria-pressed','true');
+        var alvo = botao.getAttribute('data-filtro');
+        cartoes.forEach(function(cartao){
+          var mostrar = alvo === 'todos' || cartao.getAttribute('data-categoria') === alvo;
+          cartao.style.display = mostrar ? '' : 'none';
+        });
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>
